@@ -1,0 +1,3 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","geometry":{"type":"Point","coordinates":[13.2166904,32.8764166,0]},"properties":{"name":"مصرف الضمان الإسلامي - فرع طرابلس","styleUrl":"#icon-1899-0F9D58-nodesc","icon-opacity":1,"icon-color":"#0f9d58","icon-scale":1,"icon-offset":[32,64],"icon-offset-units":["pixels","insetPixels"],"icon":"https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png"}}
+]}
